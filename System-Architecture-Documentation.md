@@ -40,8 +40,6 @@ Explicit overview of stakeholders of the system, i.e. all person, roles or organ
 
 # 3. Context and Scope
 
-
-
 System scope and context - as the name suggests - delimits your system (i.e. your scope) from all its communication partners (neighboring systems and users, i.e. the context of your system). It thereby specifies the external interfaces.
 
 If necessary, differentiate the business context (domain specific inputs and outputs) from the technical context (channels, protocols, hardware).
@@ -58,8 +56,14 @@ There are three parts to consider, when developing the Underwatch game system.
 1. The game engine:
 
 We decideded to use the Java game library libgdx <https://libgdx.com/>
+
 2. The backend technology:
-We will use Java and Spring Boot for our backend and as our database we will use Postgresql
+
+We will use Java and Spring Boot for our backend and as our database we will use PostgreSQL as our database technology
+
+3. The frontend framework:
+
+We will use React <https://react.dev/> to build the website containing the high scores and a frontpage in order to advertise Underwatch
 
 # 5. Building Block View
 # 5.1 White Box Overall System
