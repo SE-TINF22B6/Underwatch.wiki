@@ -52,7 +52,8 @@ Specification of all communication partners (users, IT-systems, …) with explan
 
 ## 3.2 Technical context
 
-![system_and_scope](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/04ddd8c0-e7c0-4c58-8743-af3129434d56)
+![system_and_scope drawio](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/7a4c6160-1282-4b23-ad76-b8aab20f2be2)
+
 
 
 Technical interfaces (channels and transmission media) linking your system to its environment. In addition a mapping of domain specific input/output to the channels, i.e. an explanation with I/O uses which channel.
