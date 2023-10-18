@@ -5,21 +5,21 @@ Underwatch is a roguelike adventure that immerses players in an enigmatic underw
 
 ## 1.1 Requirements Overview
 
-The purpose of this documentation is to:
+Underwatch consists of three parts:
+1. The game
+2. A database storing individual high scores
+3. A website to show the high scores archived by the players
 
-- Describe the architecture of the system.
-- Explain the design decisions made during the development.
-- Provide insights into the system's components and their interactions.
+
 
 ## 1.2 Quality Goals
 <img width="799" alt="Screenshot 2023-10-18 at 14 38 01" src="https://github.com/SE-TINF22B6/Underwatch/assets/87950162/a407dcaf-1f93-4ef1-a589-a6a199d75db9">
-
-Content
-The top three (max five) quality goals for the architecture whose fulfillment is of highest importance to the major stakeholders. We really mean quality goals for the architecture. Don’t confuse them with project goals. They are not necessarily identical.
-
-The ISO 25010 standard provides a nice overview of potential topics of interest:
-
-
+`
+|Goal|Description|
+|--  |--  |
+|1. User engagement  | The users should be engaged while playing the game|
+|2. Self-descriptiveness | The game should be easy to understand with low efforts|
+|3. Installability | The game should run on all major platforms (windows, linux, mac)| 
 
 ## 1.3 Stakeholders
 
