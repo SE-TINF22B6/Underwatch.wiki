@@ -2,5 +2,5 @@ Welcome to the Underwatch wiki!
 
 This is the home to the GitHub Wikipages for the Underwatch™ Game Project.
 This Project is part of the third semester educational program at DHBW-Karlsruhe for course TINF22B6
-The documentation after the arc42 https://arc42.org/ standard will live inside the wikipages
-For further information on the documentation of arc42 please visit https://docs.arc42.org/home/
+The documentation after the arc42 [[https://arc42.org/]] standard will live inside the wikipages
+For further information on the documentation of arc42 please visit [[https://docs.arc42.org/home/]]
