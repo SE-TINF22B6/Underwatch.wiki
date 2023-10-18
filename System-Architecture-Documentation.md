@@ -1,4 +1,4 @@
-``# 1. Introduction and Goals
+# 1. Introduction and Goals
 **Underwatch**
 
 Underwatch is a roguelike adventure that immerses players in an enigmatic underworld. Here, they take on the role of fearless explorers, armed with a diverse and imaginative array of weapons. As they navigate through procedurally generated environments, they must confront relentless bullet storms, vanquish formidable adversaries, and challenge one-of-a-kind bosses.
@@ -14,6 +14,8 @@ Underwatch consists of three parts:
 
 ## 1.2 Quality Goals
 <img width="799" alt="Screenshot 2023-10-18 at 14 38 01" src="https://github.com/SE-TINF22B6/Underwatch/assets/87950162/a407dcaf-1f93-4ef1-a589-a6a199d75db9">
+
+
 
 | Goal                    | Description                                                      |
 |-------------------------|------------------------------------------------------------------|
@@ -32,8 +34,9 @@ Explicit overview of stakeholders of the system, i.e. all person, roles or organ
 - have to come up with decisions about the system or its development
 
 # 2. Constraints
-
-List any constraints that have influenced the system's architecture, including technology, security, and regulatory constraints.
+1. Deadline until the end of the 4. semester
+2. Underwatch shall be platform independent
+3. Installable as an application.
 
 # 3. Context and Scope
 
