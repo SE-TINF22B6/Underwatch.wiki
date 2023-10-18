@@ -51,8 +51,8 @@ Specification of all communication partners (users, IT-systems, …) with explan
 
 
 ## 3.2 Technical context
+![system_and_scope drawio](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/08b7ecef-4eb7-40e8-82f6-889fd6a67894)
 
-![system_and_scope drawio](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/7a4c6160-1282-4b23-ad76-b8aab20f2be2)
 
 
 
