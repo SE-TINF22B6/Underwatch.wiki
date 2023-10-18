@@ -54,15 +54,12 @@ Technical interfaces (channels and transmission media) linking your system to it
 # 4. Solution Strategy
 There are three parts to consider, when developing the Underwatch game system.
 1. The game engine:
-
 We decideded to use the Java game library libgdx <https://libgdx.com/>
 
 2. The backend technology:
-
 We will use Java and Spring Boot for our backend and as our database we will use PostgreSQL as our database technology
 
 3. The frontend framework:
-
 We will use React <https://react.dev/> to build the website containing the high scores and a frontpage in order to advertise Underwatch
 
 # 5. Building Block View
