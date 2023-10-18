@@ -15,10 +15,11 @@ Underwatch consists of three parts:
 ## 1.2 Quality Goals
 <img width="799" alt="Screenshot 2023-10-18 at 14 38 01" src="https://github.com/SE-TINF22B6/Underwatch/assets/87950162/a407dcaf-1f93-4ef1-a589-a6a199d75db9">
 
-| Goal | Description |
-| 1. User engagement  | The users should be engaged while playing the game |
-| 2. Self-descriptiveness | The game should be easy to understand with low efforts |
-| 3. Installability | The game should run on all major platforms (windows, linux, mac) | 
+| Goal                    | Description                                                      |
+|-------------------------|------------------------------------------------------------------|
+| 1. User Engagement      | The users should be engaged while playing the game               |
+| 2. Self-descriptiveness | The game should be easy to understand with low efforts           |
+| 3.  Installability      | The game should run on all major platforms (windows, linux, mac) |
 
 ## 1.3 Stakeholders
 
