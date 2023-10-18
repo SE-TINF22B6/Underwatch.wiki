@@ -12,6 +12,7 @@ The purpose of this documentation is to:
 - Provide insights into the system's components and their interactions.
 
 ## 1.2 Quality Goals
+<img width="799" alt="Screenshot 2023-10-18 at 14 38 01" src="https://github.com/SE-TINF22B6/Underwatch/assets/87950162/a407dcaf-1f93-4ef1-a589-a6a199d75db9">
 
 Content
 The top three (max five) quality goals for the architecture whose fulfillment is of highest importance to the major stakeholders. We really mean quality goals for the architecture. Don’t confuse them with project goals. They are not necessarily identical.
