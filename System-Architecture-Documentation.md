@@ -1,10 +1,8 @@
-# System Architecture Documentation - arc42 Template
-
-## 1. Introduction
+# 1. Introduction and Goals
 
 This document provides an overview of the architecture of [Your Project Name]. It is structured according to the arc42 architecture documentation template and serves as a reference for developers and other stakeholders.
 
-### 1.1 Purpose
+# 1.1 Requirements Overview
 
 The purpose of this documentation is to:
 
@@ -12,81 +10,90 @@ The purpose of this documentation is to:
 - Explain the design decisions made during the development.
 - Provide insights into the system's components and their interactions.
 
-## 2. Stakeholders
+## 1.2 Quality Goals
 
-Identify the key stakeholders involved in the project, such as developers, testers, project managers, and end-users.
+Content
+The top three (max five) quality goals for the architecture whose fulfillment is of highest importance to the major stakeholders. We really mean quality goals for the architecture. Don’t confuse them with project goals. They are not necessarily identical.
 
-## 3. System Scope
+The ISO 25010 standard provides a nice overview of potential topics of interest:
 
-Provide a brief description of the system's scope and its context in the overall architecture.
 
-## 4. Architecture Constraints
+
+## 1.3 Stakeholders
+
+Explicit overview of stakeholders of the system, i.e. all person, roles or organizations that
+
+- should know the architecture
+- have to be convinced of the architecture
+- have to work with the architecture or with code
+- need the documentation of the architecture for their work
+- have to come up with decisions about the system or its development
+
+# 2. Constraints
 
 List any constraints that have influenced the system's architecture, including technology, security, and regulatory constraints.
 
-## 5. Architectural Decisions
+# 3. Context and Scope
 
-Document key architectural decisions made during the project, including rationale and implications.
+System scope and context - as the name suggests - delimits your system (i.e. your scope) from all its communication partners (neighboring systems and users, i.e. the context of your system). It thereby specifies the external interfaces.
 
-### 5.1 Decision 1: Technology Stack
+If necessary, differentiate the business context (domain specific inputs and outputs) from the technical context (channels, protocols, hardware).
 
-- **Decision**: We chose [Technology X] for the backend and [Technology Y] for the frontend.
-- **Rationale**: [Explain the reasons for this decision.]
-- **Implications**: [Discuss the impact of this decision on the project.]
+## 3.1 Business context
+Specification of all communication partners (users, IT-systems, …) with explanations of domain specific inputs and outputs or interfaces. Optionally you can add domain specific formats or communication protocols.
 
-### 5.2 Decision 2: Microservices Architecture
 
-- **Decision**: We adopted a microservices architecture to enhance scalability and maintainability.
-- **Rationale**: [Explain the reasons for this decision.]
-- **Implications**: [Discuss the impact of this decision on the project.]
+## 3.2 Technical context
+Technical interfaces (channels and transmission media) linking your system to its environment. In addition a mapping of domain specific input/output to the channels, i.e. an explanation with I/O uses which channel.
 
-## 6. Building Blocks
+# 4. Solution Strategy
+A short summary and explanation of the fundamental decisions and solution strategies, that shape the system’s architecture. These include
 
-Describe the primary building blocks of the system, such as components, modules, and services.
+- technology decisions
+- decisions about the top-level decomposition of the system, e.g. usage of an architectural pattern or design pattern
+- decisions on how to achieve key quality goals
+- relevant organizational decisions, e.g. selecting a development process or delegating certain tasks to third parties.
 
-### 6.1 Component 1
+# 5. Building Block View
+# 5.1 White Box Overall System
 
-- **Responsibility**: [Explain the responsibility of this component.]
-- **Technology**: [Specify the technologies and tools used for this component.]
-- **Dependencies**: [List external dependencies or components it relies on.]
+# 6. Runtime View
+# 6.1 <Runtime Scenario 1>
+# 6.2 <Runtime Scenario 2>
+# 6.3 <Runtime Scenario 3>
 
-### 6.2 Component 2
+# 7. Deployment view
+## 7.1 Infrastructure Level 1
+### 7.1.1 <Infrastructure element 1>
 
-- ...
+# 8. Crosscutting Concepts
+This section describes overall, principal regulations and solution ideas that are relevant in multiple parts (→ cross-cutting) of your system. Such concepts are often related to multiple building blocks. They include many different topics, such as
 
-## 7. Cross-Cutting Concerns
+# 9. Architecture Decisions
+ADR'S have the followning form:
+# 9.1 <ADR 1>
+Date
+Title
+Context
+Decision
+Status
+Consequences
 
-Address cross-cutting concerns such as security, logging, and error handling.
+# 10. Quality Requirements
+This section contains all quality requirements as quality tree with scenarios. The most important ones have already been described in section 1.2. (quality goals)
 
-## 8. Views
+Here you can also capture quality requirements with lesser priority, which will not create high risks when they are not fully achieved.
 
-Create architectural views to illustrate the system's structure and interactions. Use diagrams as necessary.
+## 10.1 Quality Requirements
+## 10.2 Quality Scenarios
 
-### 8.1 Context Diagram
+# 11. Risks and Technical Debt
+A list of identified technical risks or technical debts, ordered by priority
+Important. Risks should be specific for the project, and not things, that always are a risk for example:
+Developer is sick. This is a general risk for every project
+# 12. Glossary
+a table of words with specific meaning in the project
 
-![Context Diagram](images/context-diagram.png)
 
-### 8.2 Component Diagram
 
-![Component Diagram](images/component-diagram.png)
-
-## 9. Quality Attributes
-
-Specify quality attributes (e.g., performance, scalability, reliability) and explain how the architecture supports them.
-
-## 10. Risks and Technical Debt
-
-Identify potential risks and technical debt in the architecture and propose strategies for mitigation.
-
-## 11. Glossary
-
-Define terms and acronyms used in the documentation.
-
-## 12. References
-
-List all relevant references and external sources.
-
-## 13. Appendix
-
-Include any additional information, code snippets, or details that support the documentation.
 
