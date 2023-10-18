@@ -46,11 +46,6 @@ System scope and context - as the name suggests - delimits your system (i.e. you
 
 If necessary, differentiate the business context (domain specific inputs and outputs) from the technical context (channels, protocols, hardware).
 
-## 3.1 Business context
-Specification of all communication partners (users, IT-systems, …) with explanations of domain specific inputs and outputs or interfaces. Optionally you can add domain specific formats or communication protocols.
-
-
-## 3.2 Technical context
 ![system_and_scope drawio](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/08b7ecef-4eb7-40e8-82f6-889fd6a67894)
 
 
