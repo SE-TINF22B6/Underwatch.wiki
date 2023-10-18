@@ -2,7 +2,7 @@
 
 This document provides an overview of the architecture of [Your Project Name]. It is structured according to the arc42 architecture documentation template and serves as a reference for developers and other stakeholders.
 
-# 1.1 Requirements Overview
+## 1.1 Requirements Overview
 
 The purpose of this documentation is to:
 
