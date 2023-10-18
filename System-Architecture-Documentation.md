@@ -40,6 +40,8 @@ Explicit overview of stakeholders of the system, i.e. all person, roles or organ
 
 # 3. Context and Scope
 
+
+
 System scope and context - as the name suggests - delimits your system (i.e. your scope) from all its communication partners (neighboring systems and users, i.e. the context of your system). It thereby specifies the external interfaces.
 
 If necessary, differentiate the business context (domain specific inputs and outputs) from the technical context (channels, protocols, hardware).
@@ -49,6 +51,9 @@ Specification of all communication partners (users, IT-systems, …) with explan
 
 
 ## 3.2 Technical context
+
+![system_and_scope drawio](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/15b3793e-bebb-4ca0-b1fb-9e717dd3c614)
+
 Technical interfaces (channels and transmission media) linking your system to its environment. In addition a mapping of domain specific input/output to the channels, i.e. an explanation with I/O uses which channel.
 
 # 4. Solution Strategy
