@@ -54,12 +54,12 @@ If necessary, differentiate the business context (domain specific inputs and out
 Technical interfaces (channels and transmission media) linking your system to its environment. In addition a mapping of domain specific input/output to the channels, i.e. an explanation with I/O uses which channel.
 
 # 4. Solution Strategy
-A short summary and explanation of the fundamental decisions and solution strategies, that shape the system’s architecture. These include
+There are three parts to consider, when developing the Underwatch game system.
+1. The game engine:
 
-- technology decisions
-- decisions about the top-level decomposition of the system, e.g. usage of an architectural pattern or design pattern
-- decisions on how to achieve key quality goals
-- relevant organizational decisions, e.g. selecting a development process or delegating certain tasks to third parties.
+We decideded to use the Java game library libgdx <https://libgdx.com/>
+2. The backend technology:
+We will use Java and Spring Boot for our backend and as our database we will use Postgresql
 
 # 5. Building Block View
 # 5.1 White Box Overall System
