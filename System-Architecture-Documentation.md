@@ -33,6 +33,14 @@ Explicit overview of stakeholders of the system, i.e. all person, roles or organ
 - need the documentation of the architecture for their work
 - have to come up with decisions about the system or its development
 
+| Stakeholder | Group      | Desire                                                             |
+|-------------+------------+--------------------------------------------------------------------|
+| Students    | Developers | Implement the Game                                                 |
+| Miss Li     | Investor   | Finished good project according to the software engineering course |
+|-------------+------------+--------------------------------------------------------------------|
+
+
+
 # 2. Constraints
 1. Deadline until the end of the 4. semester
 2. Underwatch shall be platform independent
