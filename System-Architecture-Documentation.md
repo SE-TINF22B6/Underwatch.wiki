@@ -34,7 +34,7 @@ Explicit overview of stakeholders of the system, i.e. all person, roles or organ
 - have to come up with decisions about the system or its development
 
 | Stakeholder | Group      | Desire                                                             |
-|-------------+------------+--------------------------------------------------------------------|
+|-------------|------------|--------------------------------------------------------------------|
 | Students    | Developers | Implement the Game                                                 |
 | Miss Li     | Investor   | Finished good project according to the software engineering course |
 
