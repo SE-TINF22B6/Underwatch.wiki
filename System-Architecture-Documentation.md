@@ -37,7 +37,6 @@ Explicit overview of stakeholders of the system, i.e. all person, roles or organ
 |-------------+------------+--------------------------------------------------------------------|
 | Students    | Developers | Implement the Game                                                 |
 | Miss Li     | Investor   | Finished good project according to the software engineering course |
-|-------------+------------+--------------------------------------------------------------------|
 
 
 
