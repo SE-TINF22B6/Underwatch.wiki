@@ -39,12 +39,12 @@ Explicit overview of stakeholders of the system, i.e. all person, roles or organ
 | Miss Li     | Investor   | Finished good project according to the software engineering course |
 
 ### 1.3.1 Personas
-#### 1.3.1.1 Persona 1
-Persona Name: Sarah Miller
-Age: 28
-Gender: Female
-Location: Los Angeles, California
-Occupation: Graphic Designer
+#### 1.3.1.1 Persona 1 "Casual Gamer"
+- Persona Name: Sarah Miller
+- Age: 28
+- Gender: Female
+- Location: Los Angeles, California
+- Occupation: Graphic Designer
 
 Background: Sarah is a graphic designer with a passion for video games. She spends long hours in front of her computer creating visual designs, and she enjoys gaming as a way to relax and unwind. She's a fan of hack-and-slash games and appreciates good design in games.
 
@@ -84,7 +84,7 @@ Feedback and Suggestions:
 - She could suggest improvements for better user engagement and artistic design elements.
 
 This user persona, Sarah Miller, represents a potential player of your 2D, top-down, hack-and-slash game. Understanding Sarah's goals, needs, and preferences will help you design a game that resonates with players like her.
-#### 1.3.1.2 Persona 2
+#### 1.3.1.2 Persona 2 "Streamer"
 
 - Name: Alex "ShadowHunter"
 - Age: 25
@@ -154,7 +154,7 @@ This user persona, Sarah Miller, represents a potential player of your 2D, top-d
 
 - Alex may provide feedback on game balance, feature requests, or bug reports related to Underwatch, as his audience often identifies issues while watching his streams. He may also suggest ways to improve the community engagement features within the game.
 
-#### 1.3.1.3 Persona 3
+#### 1.3.1.3 Persona 3 "Professional Gamer"
 - Name: Jimmy Catch
 - Age: 12
 - Gender: male
