@@ -84,6 +84,100 @@ Feedback and Suggestions:
 - She could suggest improvements for better user engagement and artistic design elements.
 
 This user persona, Sarah Miller, represents a potential player of your 2D, top-down, hack-and-slash game. Understanding Sarah's goals, needs, and preferences will help you design a game that resonates with players like her.
+#### 1.3.1.2 Persona 2
+
+- Name: Alex "ShadowHunter"
+- Age: 25
+- Gender: Male
+- Location: Chicago, Illinois
+- Occupation: Professional Game Streamer
+
+ Background
+
+- Background: Alex, known as "ShadowHunter" in the gaming community, is a dedicated and skilled game streamer specializing in roguelike adventures. He has built a substantial following over the years, thanks to his in-depth knowledge of the genre and his engaging on-screen personality.
+
+ Goals and Needs
+
+- Goals: Alex's primary goal is to entertain and educate his audience by delivering top-tier Underwatch gameplay, expert tips, and strategies. He also aims to expand his streaming channel's reach and foster collaborations with fellow gaming content creators.
+
+- Needs: Alex requires an active and supportive gaming community, up-to-date information about Underwatch, and a reliable gaming setup to ensure high-quality streams.
+
+ Demographics
+
+- Age: 25
+- Gender: Male
+- Location: Chicago, Illinois
+- Marital Status: Single
+- Education: Bachelor's Degree in Computer Science
+
+ Behavior and Preferences
+
+- Preferred Communication Channels: Twitch for streaming, Discord for community interaction, Twitter for updates, and YouTube for posting highlights.
+
+- Technology Proficiency: Tech-savvy; well-versed in streaming software, gaming peripherals, and PC hardware.
+
+- Hobbies and Interests: Gaming (particularly roguelike and indie games), game development, cosplay, and participation in gaming conventions.
+
+- Motivations: Alex is motivated by his passion for gaming and his desire to build a strong and supportive gaming community. He also seeks opportunities for sponsorships and partnerships within the gaming industry.
+
+- Frustrations: Unreliable internet connections, technical issues during streams, and dealing with toxic individuals in his audience or the gaming community.
+
+ Usage of Your Product/Service
+
+- How they use our product/service: Alex employs Underwatch as the primary game for his streaming content. He showcases his gameplay, explores various character builds, and interacts with his audience while discussing strategies and lore within the game.
+
+- Frequency of use: He streams Underwatch at least four days a week, with each session lasting 3-4 hours.
+
+- Key Pain Points: Alex occasionally encounters issues with server stability, which can disrupt his streams. He also seeks constant updates and patches for the game to keep his content fresh and engaging.
+
+ Additional Information
+
+- Quotes:
+  - "Underwatch is not just a game for me; it's an adventure, and I love sharing that adventure with my audience."
+  - "I'm always on the lookout for new game mechanics and hidden secrets in Underwatch to share with my viewers."
+
+- Image: [Insert Image of Alex "ShadowHunter" - A confident, tech-savvy game streamer with a dynamic and energetic presence.]
+
+ Scenarios
+
+- Alex will play Underwatch live on his Twitch channel, engaging with his viewers, sharing tips and strategies, and discussing the latest updates and developments in the game.
+
+- He may host special events or challenges for his audience, like speed runs or viewer-submitted character builds in Underwatch.
+
+- Alex could participate in community tournaments or collaborations with other streamers centered around Underwatch.
+
+ Goals with Our Product/Service
+
+- Alex aims to keep his Underwatch streams entertaining and informative by exploring new content and sharing in-depth guides and strategies. He hopes to maintain a close connection with his viewers, providing them with the latest news and updates about the game.
+
+ Feedback and Suggestions
+
+- Alex may provide feedback on game balance, feature requests, or bug reports related to Underwatch, as his audience often identifies issues while watching his streams. He may also suggest ways to improve the community engagement features within the game.
+
+#### 1.3.1.3 Persona 3
+•    Name: Jimmy Catch
+    •    Age: 12
+    •    Gender: male
+    •    Location: Sweden
+    •    Occupation: Student
+
+Background
+    •    Background: Jimmy is a professional video gamer. He likes rapid, fast paced action games which have a simple graphic.
+
+Goals and Needs
+    •    Goals: He wants to practice his aim and warm up before competitive play.
+    •    Needs: A quick to learn, hard to master mechanical game. 
+
+Behaviour and Preferences
+    •    Preferred Communication Channels: Social Media, rarely mail
+    •    Technology Proficiency: Tech-savvy
+    •    Hobbies and Interests: video gaming
+    •    Motivations: getting better competitively
+    •    Frustrations: control lock and forced cutscenes
+        Usage of Your Product/Service
+    •    How they use our product/service: They use the game on a casual basis to practice their aim as well as an easy way to warm up
+    •    Frequency of use: They will use the game on a daily basis with the average session time being around 30min to 1h
+    •    Key Pain Points: Quick start up times, rapid gameplay, workable visuals
 
 # 2. Constraints
 1. Deadline until the end of the 4. semester
