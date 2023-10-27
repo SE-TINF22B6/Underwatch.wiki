@@ -155,29 +155,30 @@ This user persona, Sarah Miller, represents a potential player of your 2D, top-d
 - Alex may provide feedback on game balance, feature requests, or bug reports related to Underwatch, as his audience often identifies issues while watching his streams. He may also suggest ways to improve the community engagement features within the game.
 
 #### 1.3.1.3 Persona 3
-•    Name: Jimmy Catch
-    •    Age: 12
-    •    Gender: male
-    •    Location: Sweden
-    •    Occupation: Student
+- Name: Jimmy Catch
+- Age: 12
+- Gender: male
+- Location: Sweden
+- Occupation: Student
 
 Background
-    •    Background: Jimmy is a professional video gamer. He likes rapid, fast paced action games which have a simple graphic.
+- Background: Jimmy is a professional video gamer. He likes rapid, fast paced action games which have a simple graphic.
 
 Goals and Needs
-    •    Goals: He wants to practice his aim and warm up before competitive play.
-    •    Needs: A quick to learn, hard to master mechanical game. 
+- Goals: He wants to practice his aim and warm up before competitive play.
+- Needs: A quick to learn, hard to master mechanical game. 
 
 Behaviour and Preferences
-    •    Preferred Communication Channels: Social Media, rarely mail
-    •    Technology Proficiency: Tech-savvy
-    •    Hobbies and Interests: video gaming
-    •    Motivations: getting better competitively
-    •    Frustrations: control lock and forced cutscenes
-        Usage of Your Product/Service
-    •    How they use our product/service: They use the game on a casual basis to practice their aim as well as an easy way to warm up
-    •    Frequency of use: They will use the game on a daily basis with the average session time being around 30min to 1h
-    •    Key Pain Points: Quick start up times, rapid gameplay, workable visuals
+- Preferred Communication Channels: Social Media, rarely mail
+- Technology Proficiency: Tech-savvy
+- Hobbies and Interests: video gaming
+- Motivations: getting better competitively
+- Frustrations: control lock and forced cutscenes
+
+Usage of Your Product/Service
+- How they use our product/service: They use the game on a casual basis to practice their aim as well as an easy way to warm up
+- Frequency of use: They will use the game on a daily basis with the average session time being around 30min to 1h
+- Key Pain Points: Quick start up times, rapid gameplay, workable visuals
 
 # 2. Constraints
 1. Deadline until the end of the 4. semester
