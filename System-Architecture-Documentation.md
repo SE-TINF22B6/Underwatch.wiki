@@ -38,7 +38,52 @@ Explicit overview of stakeholders of the system, i.e. all person, roles or organ
 | Students    | Developers | Implement the Game                                                 |
 | Miss Li     | Investor   | Finished good project according to the software engineering course |
 
+### 1.3.1 Personas
+#### 1.3.1.1 Persona 1
+Persona Name: Sarah Miller
+Age: 28
+Gender: Female
+Location: Los Angeles, California
+Occupation: Graphic Designer
 
+Background: Sarah is a graphic designer with a passion for video games. She spends long hours in front of her computer creating visual designs, and she enjoys gaming as a way to relax and unwind. She's a fan of hack-and-slash games and appreciates good design in games.
+
+Goals and Needs:
+- Primary Goal: To find a visually captivating and engaging hack-and-slash game that offers a simple gaming experience.
+- Needs: Sarah is looking for a simple designed game with. She values a smooth and responsive gaming experience.
+
+Demographics:
+- Age: 28
+- Gender: Female
+- Location: Los Angeles, California
+- Marital Status: Single
+- Education: Bachelor's degree in Graphic Design
+
+Behavior and Preferences:
+- Preferred Communication Channels: Social Media, Gaming Forums
+- Technology Proficiency: Tech-savvy
+- Hobbies and Interests: Graphic design, gaming, art, reading fantasy novels
+- Motivations: Seeking an escape from her daily routine, experiencing immersive worlds, and enjoying artistic game design.
+- Frustrations: Slow or unresponsive gameplay, poorly designed games.
+
+Usage of Your Product/Service:
+- How they use your product/service: Sarah plays the game during her free time, often in the evenings or on weekends.
+- Frequency of use: She plays the game regularly, around 10-15 hours per week.
+- Key Pain Points: Any lag or technical issues within the game and poorly designed graphics.
+
+Scenarios:
+1. Sarah starts a new game and is looking for a visually appealing and challenging hack-and-slash experience.
+2. She encounters a difficult battle and seeks strategies.
+3. After completing the game, she provides feedback on the gameplay and game design.
+
+Goals with Your Product/Service:
+- Sarah hopes to find a game that provides an exciting and immersive hack-and-slash experience with well-designed graphics.
+
+Feedback and Suggestions:
+- Sarah might provide feedback on game mechanics and game design.
+- She could suggest improvements for better user engagement and artistic design elements.
+
+This user persona, Sarah Miller, represents a potential player of your 2D, top-down, hack-and-slash game. Understanding Sarah's goals, needs, and preferences will help you design a game that resonates with players like her.
 
 # 2. Constraints
 1. Deadline until the end of the 4. semester
