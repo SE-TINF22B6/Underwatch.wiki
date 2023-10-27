@@ -186,6 +186,9 @@ Usage of Your Product/Service
 3. Installable as an application.
 
 # 3. Context and Scope
+## 3.1 Business Context
+
+## 3.2 Technical Context
 
 System scope and context - as the name suggests - delimits your system (i.e. your scope) from all its communication partners (neighboring systems and users, i.e. the context of your system). It thereby specifies the external interfaces.
 
