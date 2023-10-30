@@ -216,14 +216,15 @@ We will use React <https://react.dev/> to build the website containing the high 
 # 5.1 White Box Overall System
 
 # 6. Runtime View
-# 6.1 <Runtime Scenario 1>
+# 6.1 Player wants to purchase an Item
+![a_dg_001](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/6133bb69-3f3c-4d5c-a11c-3fb6a2f89cdf)
+
 # 6.2 <Runtime Scenario 2>
 # 6.3 <Runtime Scenario 3>
 
 # 7. Deployment view
 ## 7.1 Infrastructure Level 1
 ### 7.1.1 <Infrastructure element 1>
-
 # 8. Crosscutting Concepts
 This section describes overall, principal regulations and solution ideas that are relevant in multiple parts (→ cross-cutting) of your system. Such concepts are often related to multiple building blocks. They include many different topics, such as
 
