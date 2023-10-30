@@ -187,6 +187,8 @@ Usage of Your Product/Service
 
 # 3. Context and Scope
 ## 3.1 Business Context
+### 3.1.1 Website Context
+![UseCase-diagram](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/ba30c9e6-aad8-4a79-a173-9331769ad0b8)
 
 ## 3.2 Technical Context
 
@@ -219,8 +221,11 @@ We will use React <https://react.dev/> to build the website containing the high 
 # 6.1 Player wants to purchase an Item
 ![a_dg_001](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/6133bb69-3f3c-4d5c-a11c-3fb6a2f89cdf)
 
-# 6.2 <Runtime Scenario 2>
-# 6.3 <Runtime Scenario 3>
+# 6.2 Player Shoots a weapon
+![a_dg_002](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/e6cabb9e-46ca-44e2-aac8-a295fd534ad3)
+
+# 6.3 Player wants to see highscores on website
+![Activity-diagram_2](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/55ee7cb7-ffdc-4ca9-a0ca-e63ee5a7b9d7)
 
 # 7. Deployment view
 ## 7.1 Infrastructure Level 1
