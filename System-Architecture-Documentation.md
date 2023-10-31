@@ -231,7 +231,8 @@ We will use React <https://react.dev/> to build the website containing the high 
 ![Activity-diagram_2](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/55ee7cb7-ffdc-4ca9-a0ca-e63ee5a7b9d7)
 
 ## 6.3 Player wants to filter high scores on website
-![filter_highscores_sqd drawio](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/e5c03a77-5af3-4001-aa9e-6c4c45d5380b)
+![hell drawio](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/1b439a7d-2728-45f7-b339-c481bf23ec38)
+
 
 # 7. Deployment view
 ## 7.1 Infrastructure Level 1
