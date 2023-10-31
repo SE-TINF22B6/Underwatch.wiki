@@ -221,14 +221,17 @@ We will use React <https://react.dev/> to build the website containing the high 
 # 5.1 White Box Overall System
 
 # 6. Runtime View
-# 6.1 Player wants to purchase an Item
+## 6.1 Player wants to purchase an Item
 ![a_dg_001](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/6133bb69-3f3c-4d5c-a11c-3fb6a2f89cdf)
 
-# 6.2 Player Shoots a weapon
+## 6.2 Player Shoots a weapon
 ![a_dg_002](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/e6cabb9e-46ca-44e2-aac8-a295fd534ad3)
 
-# 6.3 Player wants to see highscores on website
+## 6.3 Player wants to see high scores on website
 ![Activity-diagram_2](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/55ee7cb7-ffdc-4ca9-a0ca-e63ee5a7b9d7)
+
+## 6.3 Player wants to filter high scores on website
+![filter_highscores_sqd drawio](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/e5c03a77-5af3-4001-aa9e-6c4c45d5380b)
 
 # 7. Deployment view
 ## 7.1 Infrastructure Level 1
@@ -237,7 +240,7 @@ We will use React <https://react.dev/> to build the website containing the high 
 This section describes overall, principal regulations and solution ideas that are relevant in multiple parts (→ cross-cutting) of your system. Such concepts are often related to multiple building blocks. They include many different topics, such as
 
 # 9. Architecture Decisions
-ADR'S have the followning form:
+ADR'S have the following form:
 # 9.1 <ADR 1>
 Date
 Title
@@ -264,3 +267,4 @@ a table of words with specific meaning in the project
 
 
 
+ 
