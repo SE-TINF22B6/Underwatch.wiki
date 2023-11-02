@@ -233,6 +233,9 @@ We will use React <https://react.dev/> to build the website containing the high 
 ## 6.3 Player wants to filter high scores on website
 ![korregiertmithintergrund drawio](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/45b4f392-0be0-48fd-af0c-c8f507506e9c)
 
+## 6.3 Shop item in game
+![sqd_shopping_item](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/7249d3c7-a99f-4568-8bc9-0b71b2302b32)
+
 # 7. Deployment view
 ## 7.1 Infrastructure Level 1
 ### 7.1.1 <Infrastructure element 1>
