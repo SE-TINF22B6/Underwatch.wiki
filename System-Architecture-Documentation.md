@@ -224,6 +224,8 @@ We will use React <https://react.dev/> to build the website containing the high 
 ## 6.1 Player wants to purchase an Item
 ![a_dg_001](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/6133bb69-3f3c-4d5c-a11c-3fb6a2f89cdf)
 
+![sequence_diagram_for_shopping_item drawio](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/99908dd9-323c-482c-afdf-b2d7923bb653)
+
 ## 6.2 Player Shoots a weapon
 ![a_dg_002](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/e6cabb9e-46ca-44e2-aac8-a295fd534ad3)
 
@@ -232,9 +234,6 @@ We will use React <https://react.dev/> to build the website containing the high 
 
 ## 6.3 Player wants to filter high scores on website
 ![korregiertmithintergrund drawio](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/45b4f392-0be0-48fd-af0c-c8f507506e9c)
-
-## 6.4 Shop item in game
-![sqd_shopping_item](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/7249d3c7-a99f-4568-8bc9-0b71b2302b32)
 
 # 7. Deployment view
 ## 7.1 Infrastructure Level 1
