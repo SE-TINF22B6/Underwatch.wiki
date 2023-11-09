@@ -180,6 +180,31 @@ Usage of Your Product/Service
 - Frequency of use: They will use the game on a daily basis with the average session time being around 30min to 1h
 - Key Pain Points: Quick start up times, rapid gameplay, workable visuals
 
+#### 1.3.1.4 Persona 4 "Laptop Gamer"
+- Name: Michael Hoffmann
+- Age: 20
+- Gender: Male
+- Location: Austria
+- Occupation: Student
+
+Background:
+- Background: Michael is a Student at a University in Austria. He just uses his Laptop to play a few games in th break or while beeing in the train. Therefore his laptop has just low computing power. He also has no num-pad and cannot allways use is mouse.
+
+Goals and Needs:
+- Goals: He just want to have a bit of fun and games that doesn't require a lot of time to have progress.
+- Needs: Needs a simple game that runs on a laptop, doesn't need a num-pad.
+
+Behaviour and Preferences
+- Preferred Communication Channels: Social Media, Messanger
+- Hobbies and Interests: video gaming, sports, ...
+- Motivations: get some distaction
+- Frustrations: no changes in the gameplay
+
+Usage of Your Product/Service
+- How they use our product/service: They use the game on a casual basis to get distraction
+- Frequency of use: They will use the game on a daily basis (except the weekend) with the average session time being around 30min to 1h
+- Key Pain Points: Easy to lern, distracting, entertaining
+
 # 2. Constraints
 1. Deadline until the end of the 4. semester
 2. Underwatch shall be platform independent
