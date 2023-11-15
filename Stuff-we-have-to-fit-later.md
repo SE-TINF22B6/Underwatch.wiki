@@ -1,0 +1,7 @@
+# EER Model
+## Game
+![class_diagramm_game_short](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/0b938f02-3347-48df-bf38-d96c4001b7eb)
+![class_diagramm_game](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/c5f8438b-fc8f-4be3-bee0-b251899279c7)
+## Backend
+![scoreclassuml](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/b31f0e2b-0628-4889-a1fc-444d0013e98f)
+## Frontend
