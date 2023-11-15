@@ -5,3 +5,4 @@
 ## Backend
 ![scoreclassuml](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/b31f0e2b-0628-4889-a1fc-444d0013e98f)
 ## Frontend
+![react-component-tree](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/6411d68e-dec6-4475-9cee-2a0a44321c0e)
