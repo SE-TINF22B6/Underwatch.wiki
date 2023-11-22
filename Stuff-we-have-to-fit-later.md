@@ -16,3 +16,5 @@ https://freesound.org/people/omerbhatti34/sounds/521552/
 https://silverm.itch.io/2d-pixel-weapons
 
 https://www.reddit.com/r/PixelArt/comments/dx8oyi/bullet/?rdt=62868
+
+https://freesound.org/people/schots/sounds/382735/
