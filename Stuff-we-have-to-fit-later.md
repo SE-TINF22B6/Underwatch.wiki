@@ -14,3 +14,5 @@ https://bdragon1727.itch.io/fire-pixel-bullet-16x16/devlog/240123/2th-update-ani
 https://freesound.org/people/omerbhatti34/sounds/521552/
 
 https://silverm.itch.io/2d-pixel-weapons
+
+https://www.reddit.com/r/PixelArt/comments/dx8oyi/bullet/?rdt=62868
