@@ -8,3 +8,9 @@
 ![react-component-tree](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/6411d68e-dec6-4475-9cee-2a0a44321c0e)
 ## Revised Class Diagram
 ![revisedClassDiagram](https://github.com/SE-TINF22B6/Underwatch/assets/11832982/f019a933-d9c5-44f9-b86a-fb47cf31eeff)
+## Asset inspirations/downloads
+https://bdragon1727.itch.io/fire-pixel-bullet-16x16/devlog/240123/2th-update-animated-fire-bullet-16x16
+
+https://freesound.org/people/omerbhatti34/sounds/521552/
+
+https://silverm.itch.io/2d-pixel-weapons
