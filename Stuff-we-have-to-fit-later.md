@@ -26,3 +26,5 @@ https://www.reddit.com/r/itchio/comments/vjr14y/240_free_16x16_sprites_weapons_a
 https://deepdivegamestudio.itch.io/humanoid-asset-pack
 
 https://zenedark.itch.io/animated-orc-sprites
+
+https://freesound.org/people/Timbre/sounds/404028/
