@@ -22,3 +22,5 @@ https://freesound.org/people/schots/sounds/382735/
 https://opengameart.org/content/tiny-gun-icons-16x16
 
 https://www.reddit.com/r/itchio/comments/vjr14y/240_free_16x16_sprites_weapons_and_bows_related/
+
+https://deepdivegamestudio.itch.io/humanoid-asset-pack
