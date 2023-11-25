@@ -289,9 +289,7 @@ From the quality requirements mentioned above. For our project we have identifie
 ## 10.2 Quality Scenarios
 We found the following usecases for our project:
 
-|-------------+-------------------------------------------------------+------------------------+------------------+--------------------------------------------------+---------------------------------------------------------|
 | Who         | Event                                                 | Influence              | Condition        | Action                                           | Measurement                                             |
-|-------------+-------------------------------------------------------+------------------------+------------------+--------------------------------------------------+---------------------------------------------------------|
 | Developer   | Add new Weapon                                        | Code                   | Development-time | Weapon is equipable and usable in game           | In 3 hours                                              |
 | User        | Download the Game                                     | System                 | Runtime          | User can play the game                           | 2 min                                                   |
 | User        | want to change keybindings                            | System                 | Normal Operation | keybinds are changed                             | max 3 interacations to get to change keybindings screen |
@@ -302,7 +300,6 @@ We found the following usecases for our project:
 | developer   | update game data                                      | data within the system | Development      | new version release                              | CI passes is                                            |
 | user        | filter website highscores for different game versions | System                 | Normal Operation | user can see highscorers                         | latency of 0.5 sec                                      |
 | developer   | update the wiki                                       | code                   | Development time | the wiki entry is updated for the newest version | 1 hour                                                  |
-|-------------+-------------------------------------------------------+------------------------+------------------+--------------------------------------------------+---------------------------------------------------------|
 
 # 11. Risks and Technical Debt
 A list of identified technical risks or technical debts, ordered by priority
