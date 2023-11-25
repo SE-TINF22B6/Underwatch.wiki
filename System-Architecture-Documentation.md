@@ -13,7 +13,6 @@ Underwatch consists of three parts:
 
 
 ## 1.2 Quality Goals
-<img width="799" alt="Screenshot 2023-10-18 at 14 38 01" src="https://github.com/SE-TINF22B6/Underwatch/assets/87950162/a407dcaf-1f93-4ef1-a589-a6a199d75db9">
 
 
 
@@ -279,11 +278,14 @@ Status
 Consequences
 
 # 10. Quality Requirements
-This section contains all quality requirements as quality tree with scenarios. The most important ones have already been described in section 1.2. (quality goals)
+For our quality requirements we will use the ISO 25010 Product Quality standard. For more informations regarding this standard you can visit the site https://iso25000.com/index.php/en/iso-25000-standards/iso-25010 .This section contains all quality requirements as quality tree with scenarios. The most important ones have already been described in section 1.2. (quality goals)
 
-Here you can also capture quality requirements with lesser priority, which will not create high risks when they are not fully achieved.
+<img width="799" alt="Screenshot 2023-10-18 at 14 38 01" src="https://github.com/SE-TINF22B6/Underwatch/assets/87950162/a407dcaf-1f93-4ef1-a589-a6a199d75db9">
 
 ## 10.1 Quality Requirements
+From the quality requirements mentioned above. For our project we have identified the following as most important for the success of the project 
+![iso25010](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/33969752-28d3-4a14-8f46-817eb1a296cf)
+
 ## 10.2 Quality Scenarios
 
 # 11. Risks and Technical Debt
@@ -296,4 +298,3 @@ a table of words with specific meaning in the project
 
 
 
- 
