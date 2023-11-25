@@ -290,6 +290,7 @@ From the quality requirements mentioned above. For our project we have identifie
 We found the following usecases for our project:
 
 | Who         | Event                                                 | Influence              | Condition        | Action                                           | Measurement                                             |
+|-|-|-|-|-|-|
 | Developer   | Add new Weapon                                        | Code                   | Development-time | Weapon is equipable and usable in game           | In 3 hours                                              |
 | User        | Download the Game                                     | System                 | Runtime          | User can play the game                           | 2 min                                                   |
 | User        | want to change keybindings                            | System                 | Normal Operation | keybinds are changed                             | max 3 interacations to get to change keybindings screen |
