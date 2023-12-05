@@ -211,12 +211,12 @@ Usage of Your Product/Service
 
 # 3. Context and Scope
 ## 3.1 Business Context
-![ucd_001](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/9cf04db1-a0d7-4397-9f8d-e695de32ad60)
 
 ### 3.1.1 Website Context
 ![UseCase-diagram](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/ba30c9e6-aad8-4a79-a173-9331769ad0b8)
 
 ### 3.1.2 Game Context
+![ucd_001](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/9cf04db1-a0d7-4397-9f8d-e695de32ad60)
 
 ## 3.2 Technical Context
 
