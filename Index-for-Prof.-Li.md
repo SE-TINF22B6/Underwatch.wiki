@@ -1,7 +1,6 @@
 
 # Project Handout
-TODO: @Jeremias
-- link to the project handout
+- [link to the project handout](https://1drv.ms/b/s!ApqWLk5J4pteivY3HNr2Yq1kjfxmMQ?e=YEnfcz)
 # Mid-term presentation
 TODO: @Martin
 - link to the midterm-presentation
