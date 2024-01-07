@@ -2,8 +2,7 @@
 # Project Handout
 - [link to the project handout](https://1drv.ms/b/s!ApqWLk5J4pteivY3HNr2Yq1kjfxmMQ?e=YEnfcz)
 # Mid-term presentation
-TODO: @Martin
-- link to the midterm-presentation
+- [link to the midterm-presentation](https://docs.google.com/presentation/d/1kyyRVfbU0TfokwxzMsCDk1iARtz29xJ8aZmgTZI3Njg/edit?usp=sharing)
 # Documentation
 As we used the Arc42 template for our documentation. Some of the points can be found in documentation already
 ## SRS document
