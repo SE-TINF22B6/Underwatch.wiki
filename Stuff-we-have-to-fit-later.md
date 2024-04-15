@@ -8,6 +8,23 @@
 ![react-component-tree](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/6411d68e-dec6-4475-9cee-2a0a44321c0e)
 ## Revised Class Diagram
 ![revisedClassDiagram](https://github.com/SE-TINF22B6/Underwatch/assets/11832982/f019a933-d9c5-44f9-b86a-fb47cf31eeff)
+## Lore
+In den finsteren Tiefen eines vergessenen Kerkers, der einst von mächtigen Zauberern erbaut wurde, ruht ein Geheimnis, das die Grenzen zwischen Vergangenheit und Gegenwart verwischt. Dieser Kerker, einst ein Ort der Magie und Mysterien, ist nun von den Schatten der Vergessenheit verschlungen worden. Doch das Geheimnis, das er birgt, ist weit mächtiger als die Zeit selbst.
+
+Vor vielen Jahrhunderten herrschten über diese Länder Könige und Königinnen, die sich der Kunst der Magie bedienten, um ihre Reiche zu schützen und zu erweitern. Einer dieser Könige, König Alaric, war bekannt für seine unerschütterliche Liebe zu seinem Volk und seine tiefen Kenntnisse der arkanen Künste. Er beauftragte die besten Architekten und Zauberer seiner Zeit, einen Kerker zu erschaffen, der sowohl als Schutz für sein Königreich dienen als auch als Verlies für die gefährlichsten Feinde des Reiches fungieren sollte.
+
+Der Kerker wurde erbaut und mit den mächtigsten Magiebarrieren versehen, um jegliche Fluchtversuche der Gefangenen zu vereiteln. Doch die dunklen Mächte, die in den Tiefen des Kerkers lauerten, erwiesen sich als mächtiger als erwartet. Eine uralte Finsternis, die lange vor der Zeit der Könige existierte, erwachte aus ihrem Schlaf und durchdrang die Mauern des Kerkers.
+
+Im Laufe der Zeit geriet der Kerker in Vergessenheit, und sein Name wurde aus den Chroniken gestrichen. Doch die finstere Macht, die darin gefangen war, wartete geduldig auf den Moment ihrer Freilassung.
+
+Jahrhunderte später, in einer Zeit, in der die Technologie die Welt beherrschte, entdeckten Abenteurer den vergessenen Kerker wieder. Angezogen von den Geschichten über unermesslichen Reichtum und verbotene Geheimnisse, wagten sie sich mutig in seine Tiefen.
+
+Doch was sie fanden, war mehr, als sie je erwartet hatten. Anstatt auf verlassene Gänge zu treffen, stießen sie auf eine unheilvolle Allianz aus Trolle und Skelette, die von der dunklen Magie des Kerkers korrumpiert waren. Doch das Ungewöhnlichste war, dass die Abenteurer nicht auf Schwerter und Magie zurückgreifen konnten, um sich zu verteidigen. Stattdessen fanden sie in den verstaubten Hallen des Kerkers moderne Schusswaffen.
+
+Mit diesen bewaffnet, kämpfen die Abenteurer nun gegen das Böse, das den Kerker beherrscht. Während sie sich durch die Gänge und düsteren Kammern vorwärts kämpfen, dringen sie immer weiter vor, wobei die Monster immer stärker werden.
+
+Doch je tiefer sie in die finsteren Tiefen vordringen, desto mehr wird klar, dass die wahre Gefahr nicht nur in den Tiefen des Kerkers lauert, sondern auch in den dunklen Schatten der Vergangenheit selbst.
+
 ## Asset inspirations/downloads
 https://bdragon1727.itch.io/fire-pixel-bullet-16x16/devlog/240123/2th-update-animated-fire-bullet-16x16
 
