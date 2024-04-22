@@ -45,3 +45,7 @@ https://deepdivegamestudio.itch.io/humanoid-asset-pack
 https://zenedark.itch.io/animated-orc-sprites
 
 https://freesound.org/people/Timbre/sounds/404028/
+
+https://game-endeavor.itch.io/mystic-woods
+
+https://arex-v.itch.io/damp-dungeons
