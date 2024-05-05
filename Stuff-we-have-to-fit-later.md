@@ -8,6 +8,10 @@
 ![react-component-tree](https://github.com/SE-TINF22B6/Underwatch/assets/87950162/6411d68e-dec6-4475-9cee-2a0a44321c0e)
 ## Revised Class Diagram
 ![revisedClassDiagram](https://github.com/SE-TINF22B6/Underwatch/assets/11832982/f019a933-d9c5-44f9-b86a-fb47cf31eeff)
+
+## Banner
+<img width="1250" alt="Banner" src="https://github.com/SE-TINF22B6/Underwatch/assets/122724021/3f8adb11-0176-4dd5-8002-2bbaa8ac5ef3">
+
 ## Lore
 In den finsteren Tiefen eines vergessenen Kerkers, der einst von mächtigen Zauberern erbaut wurde, ruht ein Geheimnis, das die Grenzen zwischen Vergangenheit und Gegenwart verwischt. Dieser Kerker, einst ein Ort der Magie und Mysterien, ist nun von den Schatten der Vergessenheit verschlungen worden. Doch das Geheimnis, das er birgt, ist weit mächtiger als die Zeit selbst.
 
@@ -49,3 +53,9 @@ https://freesound.org/people/Timbre/sounds/404028/
 https://game-endeavor.itch.io/mystic-woods
 
 https://arex-v.itch.io/damp-dungeons
+
+https://freesound.org/people/WakuWakuWakuWaku/sounds/422975/
+
+https://freesound.org/people/twisterman/sounds/159450/
+
+https://freesound.org/people/fastson/sounds/399122/
