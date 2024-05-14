@@ -13,42 +13,50 @@
 <img width="1250" alt="Banner" src="https://github.com/SE-TINF22B6/Underwatch/assets/122724021/3f8adb11-0176-4dd5-8002-2bbaa8ac5ef3">
 
 ## Monster Stats
-Ork1:
+Snarg(Ork1):
+![O1_vorneLaufen2](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/484809ec-71c4-4108-9a04-f87d166c61a9)
 
     Leben: 150
     Schaden: 20
 
-Ork2:
+Grommok(Ork2):
+![O2_vorneLaufen2](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/c9caf044-af7f-4a61-ac8a-ada1051ccc0c)
 
     Leben: 300
     Schaden: 30
 
-Ork3:
+Grakor(Ork3):
+![O3_vorneLaufen2](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/e45a244b-4980-4ecc-ad8c-0f494a90555f)
 
     Leben: 450
     Schaden: 40
 
-Ork4:
+Durgosh(Ork4):
+![O4_vorneLaufen2](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/210f30ed-2650-4bd3-a04b-3a85801a69ba)
 
     Leben: 600
     Schaden: 50
 
-Ork5:
+Morglak(Ork5):
+![O5_vorneLaufen2](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/71ec4fcf-c12d-46e4-a434-b6f38cbad1a6)
 
     Leben: 750
     Schaden: 60
 
 OrkBabo:
+![Babo_vorneLaufen2](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/d0d6a92d-877f-4dfd-84c2-244c545db9ac)
 
     Leben: 1000
     Schaden: 70
 
 Skelett:
+![S_SvorneLaufen2](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/e4f090cb-a360-4a04-9472-4a257d0e7d43)
 
     Leben: 300
     Schaden: 50
 
 SkelettHut:
+![SH_vorneLaufen2](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/3796da65-fc9b-4358-87f6-5f82a62f1f27)
 
     Leben: 800
     Schaden: 80
