@@ -63,6 +63,8 @@ SkelettHut:
 ## Weapon
 AK:
     ![idleak](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/7f19e99b-ffbf-4adf-b5fa-9d5d2718d649)
+![ak_animation](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/2029f9c8-d52a-42e1-a8ef-5e752b8dee84)
+
 
     Damage: 50
     Firerate: 0.7 
@@ -70,6 +72,8 @@ AK:
 
 M4:
     ![idlem4](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/c875b809-e6bd-4299-a95f-8e2526f62ce9)
+![m4_animation](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/356365d2-1187-48dd-9de8-e1953de44938)
+
 
     Damage: 40
     Firerate: 0.5
