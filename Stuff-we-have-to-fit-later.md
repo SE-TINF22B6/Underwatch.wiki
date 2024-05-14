@@ -12,6 +12,11 @@
 ## Banner
 <img width="1250" alt="Banner" src="https://github.com/SE-TINF22B6/Underwatch/assets/122724021/3f8adb11-0176-4dd5-8002-2bbaa8ac5ef3">
 
+## Monster Stats
+Ork
+Ork
+Ork
+
 ## Lore
 In den finsteren Tiefen eines vergessenen Kerkers, der einst von mächtigen Zauberern erbaut wurde, ruht ein Geheimnis, das die Grenzen zwischen Vergangenheit und Gegenwart verwischt. Dieser Kerker, einst ein Ort der Magie und Mysterien, ist nun von den Schatten der Vergessenheit verschlungen worden. Doch das Geheimnis, das er birgt, ist weit mächtiger als die Zeit selbst.
 
