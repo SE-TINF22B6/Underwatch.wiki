@@ -60,6 +60,21 @@ SkelettHut:
 
     Leben: 800
     Schaden: 80
+## Weapon
+AK:
+![idleak](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/7f19e99b-ffbf-4adf-b5fa-9d5d2718d649)
+
+Damage: 50
+Firerate: 0.8 Schuss pro Sekunde
+Range: 20
+
+M4:
+![idlem4](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/c875b809-e6bd-4299-a95f-8e2526f62ce9)
+
+Damage: 40
+Firerate: 0.5 Schuss pro Sekunde
+Range: 16
+
 
 ## Lore
 In den finsteren Tiefen eines vergessenen Kerkers, der einst von mächtigen Zauberern erbaut wurde, ruht ein Geheimnis, das die Grenzen zwischen Vergangenheit und Gegenwart verwischt. Dieser Kerker, einst ein Ort der Magie und Mysterien, ist nun von den Schatten der Vergessenheit verschlungen worden. Doch das Geheimnis, das er birgt, ist weit mächtiger als die Zeit selbst.
