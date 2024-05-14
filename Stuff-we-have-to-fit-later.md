@@ -13,9 +13,45 @@
 <img width="1250" alt="Banner" src="https://github.com/SE-TINF22B6/Underwatch/assets/122724021/3f8adb11-0176-4dd5-8002-2bbaa8ac5ef3">
 
 ## Monster Stats
-Ork
-Ork
-Ork
+Ork1:
+
+    Leben: 150
+    Schaden: 20
+
+Ork2:
+
+    Leben: 300
+    Schaden: 30
+
+Ork3:
+
+    Leben: 450
+    Schaden: 40
+
+Ork4:
+
+    Leben: 600
+    Schaden: 50
+
+Ork5:
+
+    Leben: 750
+    Schaden: 60
+
+OrkBabo:
+
+    Leben: 1000
+    Schaden: 70
+
+Skelett:
+
+    Leben: 300
+    Schaden: 50
+
+SkelettHut:
+
+    Leben: 800
+    Schaden: 80
 
 ## Lore
 In den finsteren Tiefen eines vergessenen Kerkers, der einst von mächtigen Zauberern erbaut wurde, ruht ein Geheimnis, das die Grenzen zwischen Vergangenheit und Gegenwart verwischt. Dieser Kerker, einst ein Ort der Magie und Mysterien, ist nun von den Schatten der Vergessenheit verschlungen worden. Doch das Geheimnis, das er birgt, ist weit mächtiger als die Zeit selbst.
