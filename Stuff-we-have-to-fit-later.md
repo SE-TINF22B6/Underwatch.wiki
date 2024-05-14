@@ -62,18 +62,18 @@ SkelettHut:
     Schaden: 80
 ## Weapon
 AK:
-![idleak](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/7f19e99b-ffbf-4adf-b5fa-9d5d2718d649)
+    ![idleak](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/7f19e99b-ffbf-4adf-b5fa-9d5d2718d649)
 
-Damage: 50
-Firerate: 0.8 Schuss pro Sekunde
-Range: 20
+    Damage: 50
+    Firerate: 0.8 Schuss pro Sekunde
+    Range: 20
 
 M4:
-![idlem4](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/c875b809-e6bd-4299-a95f-8e2526f62ce9)
+    ![idlem4](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/c875b809-e6bd-4299-a95f-8e2526f62ce9)
 
-Damage: 40
-Firerate: 0.5 Schuss pro Sekunde
-Range: 16
+    Damage: 40
+    Firerate: 0.5 Schuss pro Sekunde
+    Range: 16
 
 
 ## Lore
