@@ -61,3 +61,5 @@ https://freesound.org/people/twisterman/sounds/159450/
 https://freesound.org/people/fastson/sounds/399122/
 
 https://simon-develop.itch.io/ak47-m4-pixel-art-free?download
+
+https://freesound.org/people/ninebilly/sounds/520934/
