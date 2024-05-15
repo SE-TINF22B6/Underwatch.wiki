@@ -43,7 +43,7 @@ Morglak(Ork5):
     Leben: 750
     Schaden: 60
 
-OrkBabo:
+OrcBabo:
 ![Babo_vorneLaufen2](https://github.com/SE-TINF22B6/Underwatch/assets/122724021/d0d6a92d-877f-4dfd-84c2-244c545db9ac)
 
     Leben: 1000
